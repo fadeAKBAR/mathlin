@@ -1,0 +1,7 @@
+{
+  "name": "Absensi Matematika SMAN 7",
+  "description": "Aplikasi manajemen kehadiran siswa SMAN 7 Soppeng untuk Ibu Marlina, S.Pd.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
